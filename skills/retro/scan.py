@@ -122,7 +122,7 @@ def scan(since: str, outdir: Path) -> None:
     print("mcp calls per server:", dict(mcp.most_common()) or "none")
     local = [p.name for p in (CLAUDE / "skills").glob("*")
              if (p / "SKILL.md").exists()]
-    print("global skills never used:",
+    print("global skills never used (Claude Code only, Codex not counted):",
           [s for s in local if not any(k.split(":")[-1] == s for k in skills)])
     print(f"messages written to {outdir / 'messages.md'}")
 
