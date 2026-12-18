@@ -48,7 +48,7 @@ Use the run log page from Setup in SKILL.md (or the one the run prompt names). E
 - New or changed asks, with links.
 - Skipped tickets and retries for the next run.
 
-After the new entry is complete, keep the 30 newest `Run …` toggles and delete older ones, except the newest complete live entry and live entries that still hold items marked planned. Never delete any other block. If the run toggles can't be told apart cleanly, don't prune.
+Only a live run prunes, after its own entry is complete; a preview run never deletes anything. Keep the 30 newest `Run …` toggles and delete older ones, except the newest complete live entry and any live entry that still holds items marked planned or failed (unresolved retries). Never delete any other block. If the run toggles can't be told apart cleanly, don't prune.
 
 ## Failures
 
