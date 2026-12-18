@@ -9,13 +9,14 @@ Run when the user asks, or on a schedule in `unattended` mode.
 
 ## 0. Setup (fill in once)
 
-Edit this block after installing. If a field is blank, ask the user once and suggest they save the answer here. The skill expects a Notion tickets database with Status, Agent readiness, Area, Type, Priority, Project, Due date, Link, ⭐ and Created by agent columns; rename them in [fields.md](fields.md) if yours differ.
+Edit this block after installing. If a field is blank, ask the user once and suggest they save the answer here. The skill expects a Notion tickets database with Status, Agent readiness, Area, Type, Priority, Project, Due date, Link, ⭐, Created by agent and `Last edited` (a last-edited-time property, needed by `unattended`) columns; rename them in [fields.md](fields.md) if yours differ.
 
 - **Tickets data source:** `collection://___`
 - **Open view** (defines the active inventory): ___
 - **Needs your input view** (collects the asks): ___
 - **Projects data source** (target of the Project relation), optional: ___
 - **Batches data source** (for the optional "Agent batches" step), optional: ___
+- **Run log page** (`unattended` only): one Notion page the scheduled run writes its log to, e.g. `Classify tickets run log`: ___
 - **Checkpoint file:** a local JSON path for scan state, e.g. `~/.agent-state/classify-tickets.json`: ___
 
 A normal run applies changes. `preview` reports proposed changes without applying them or advancing the saved scan time. `full` reassesses every open ticket. `unattended` is for scheduled runs with nobody watching: follow [unattended.md](unattended.md), whose limits override this file. A supplied ticket or set of tickets limits the run to those open tickets. Use [scan.md](scan.md) to collect candidates and advance the checkpoint. Apply [fields.md](fields.md) to assess the ticket fields in scope and write the supported values.

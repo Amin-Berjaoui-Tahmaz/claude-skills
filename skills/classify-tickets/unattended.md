@@ -41,7 +41,7 @@ Never:
 
 ## Run log
 
-Use the single `Classify tickets run log` page given in the run prompt. Each run adds one toggle block at the top, titled `Run <UTC time> · <mode>`. It contains:
+Use the run log page from Setup in SKILL.md (or the one the run prompt names). Each run adds one toggle block at the top, titled `Run <UTC time> · <mode>`. It contains:
 - The counts: candidates, assessed, written, skipped.
 - Each change as `ticket link: property old → new`, marked planned, written, failed, conflict or proposed.
 - Proposed status changes, retitles and supersede calls, each with its reason.
